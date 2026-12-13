@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Generated abstract textile artwork">
+  <defs>
+    <linearGradient id="bg" x1="0.05" y1="0" x2="0.95" y2="1">
+      <stop offset="0%" stop-color="#e9ecdd"/>
+      <stop offset="46%" stop-color="#bcc4a4"/>
+      <stop offset="100%" stop-color="#7c8766"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0.24" cy="0.12" r="0.95">
+      <stop offset="0%" stop-color="#fff8ee" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#fff8ee" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#fff8ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.8">
+      <stop offset="50%" stop-color="#313828" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#313828" stop-opacity="0.38"/>
+    </radialGradient>
+    <linearGradient id="depth" x1="0" y1="0.6" x2="0" y2="1">
+      <stop offset="0%" stop-color="#313828" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#313828" stop-opacity="0.28"/>
+    </linearGradient>
+    <pattern id="weave" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <rect width="7" height="7" fill="none"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#313828" stroke-opacity="0.06" stroke-width="1.2"/>
+    </pattern>
+    <filter id="blur1" x="-30%" y="-10%" width="160%" height="120%">
+      <feGaussianBlur stdDeviation="17.5"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#light)"/>
+  <path d="M -122 -60 C -52 280, -182 680, -92 1060 L 446 1060 C 356 680, 486 280, 416 -60 Z" fill="#fff6e9" opacity="0.47" filter="url(#blur1)"/><path d="M 323 -60 C 393 280, 263 680, 353 1060 L 710 1060 C 620 680, 750 280, 680 -60 Z" fill="#3a2a1e" opacity="0.34" filter="url(#blur1)"/><path d="M 640 -60 C 710 280, 580 680, 670 1060 L 911 1060 C 821 680, 951 280, 881 -60 Z" fill="#fff6e9" opacity="0.47" filter="url(#blur1)"/><path d="M 836 -60 C 906 280, 776 680, 866 1060 L 1299 1060 C 1209 680, 1339 280, 1269 -60 Z" fill="#3a2a1e" opacity="0.36" filter="url(#blur1)"/><path d="M 1119 -60 C 1189 280, 1059 680, 1149 1060 L 1529 1060 C 1439 680, 1569 280, 1499 -60 Z" fill="#fff6e9" opacity="0.38" filter="url(#blur1)"/><path d="M 1369 -60 C 1439 280, 1309 680, 1399 1060 L 1680 1060 C 1590 680, 1720 280, 1650 -60 Z" fill="#3a2a1e" opacity="0.35" filter="url(#blur1)"/>
+  <path d="M 436 -40 C 510 320, 362 660, 473 1040" fill="none" stroke="#fffaf2" stroke-opacity="0.45" stroke-width="5.8" stroke-linecap="round"/><path d="M 836 -40 C 788 320, 883 660, 812 1040" fill="none" stroke="#fffaf2" stroke-opacity="0.45" stroke-width="11.6" stroke-linecap="round"/><path d="M 1180 -40 C 1246 320, 1115 660, 1213 1040" fill="none" stroke="#fffaf2" stroke-opacity="0.45" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M 0 720 C 448 620, 992 880, 1600 660 L 1600 1000 L 0 1000 Z" fill="#313828" opacity="0.2"/>
+  <rect width="1600" height="1000" fill="url(#depth)"/>
+  <rect width="1600" height="1000" fill="url(#vig)"/>
+  <rect width="1600" height="1000" fill="url(#weave)"/>
+  <rect x="0.5" y="0.5" width="1599" height="999" fill="none" stroke="#313828" stroke-opacity="0.1"/>
+</svg>
