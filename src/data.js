@@ -23,7 +23,7 @@ export const collections = [
     slug: 'everyday-modal',
     name: 'Everyday Modal',
     kicker: 'Weightless drape',
-    art: 'art/cover-everyday-modal.svg',
+    art: 'art/cover-everyday-modal.jpg',
     colors: ['#e2c3a4', '#8d977a', '#2b2926'],
     summary: 'Airy modal that presses itself flat — the quiet base layer of a daily wardrobe.',
     description:
@@ -39,7 +39,7 @@ export const collections = [
     slug: 'bamboo-jersey',
     name: 'Bamboo Jersey',
     kicker: 'Everyday stretch',
-    art: 'art/cover-bamboo-jersey.svg',
+    art: 'art/cover-bamboo-jersey.jpg',
     colors: ['#a87c60', '#b97a63', '#7b848c'],
     summary: 'Four-way stretch jersey for long days, travel and anyone who re-ties constantly.',
     description:
@@ -55,7 +55,7 @@ export const collections = [
     slug: 'printed-chiffon',
     name: 'Printed Chiffon',
     kicker: 'Occasion prints',
-    art: 'art/cover-printed-chiffon.svg',
+    art: 'art/cover-printed-chiffon.jpg',
     colors: ['#bd9a6b', '#a9765a', '#7d7392'],
     summary: 'Sheer chiffon in three original patterns — made for celebrations, not the commute.',
     description:
@@ -77,7 +77,7 @@ export const products = [
     colour: 'Sandstone',
     price: 18,
     badge: 'Core colour',
-    art: ['art/modal-sandstone-1.svg', 'art/modal-sandstone-2.svg', 'art/modal-sandstone-3.svg'],
+    art: ['art/modal-sandstone-1.jpg', 'art/modal-sandstone-2.jpg', 'art/modal-sandstone-3.jpg'],
     summary: 'A warm neutral that reads beige in daylight and almost peach under lamps.',
     description:
       'Our demo hero shade. Sandstone is the colour we would put on every mannequin if we were allowed only one — warm enough to soften a black coat, quiet enough to disappear into a neutral wardrobe.',
@@ -100,7 +100,7 @@ export const products = [
     colour: 'Olive',
     price: 18,
     badge: null,
-    art: ['art/modal-olive-1.svg', 'art/modal-olive-2.svg', 'art/modal-olive-3.svg'],
+    art: ['art/modal-olive-1.jpg', 'art/modal-olive-2.jpg', 'art/modal-olive-3.jpg'],
     summary: 'A muted green that behaves like a neutral and flatters warm and cool skin alike.',
     description:
       'Olive is the colour customers ask for after they have already bought black and beige. In this demo line it is paired with the same modal base as Sandstone, so the two can be worn together without a visible weight difference.',
@@ -123,7 +123,7 @@ export const products = [
     colour: 'Ink',
     price: 18,
     badge: 'Restocked',
-    art: ['art/modal-ink-1.svg', 'art/modal-ink-2.svg', 'art/modal-ink-3.svg'],
+    art: ['art/modal-ink-1.jpg', 'art/modal-ink-2.jpg', 'art/modal-ink-3.jpg'],
     summary: 'A deep near-black that stays matte instead of turning shiny at the folds.',
     description:
       'Black is the hardest colour to make feel expensive. This demo note describes a pigment-dyed black that keeps its depth after washing and does not pick up lint, with the same straight hem as the rest of the modal family.',
@@ -146,7 +146,7 @@ export const products = [
     colour: 'Espresso',
     price: 22,
     badge: 'Best seller',
-    art: ['art/jersey-espresso-1.svg', 'art/jersey-espresso-2.svg', 'art/jersey-espresso-3.svg'],
+    art: ['art/jersey-espresso-1.jpg', 'art/jersey-espresso-2.jpg', 'art/jersey-espresso-3.jpg'],
     summary: 'A rich brown jersey with enough grip to hold a wrap through a full day.',
     description:
       'Espresso anchors the jersey collection. The demo knit is described as dense but breathable, with four-way stretch so the wrap stays put without a single pin — the reason this shade sits at the top of the demo best-seller list.',
@@ -169,7 +169,7 @@ export const products = [
     colour: 'Clay',
     price: 22,
     badge: null,
-    art: ['art/jersey-clay-1.svg', 'art/jersey-clay-2.svg', 'art/jersey-clay-3.svg'],
+    art: ['art/jersey-clay-1.jpg', 'art/jersey-clay-2.jpg', 'art/jersey-clay-3.jpg'],
     summary: 'A softened terracotta for people who find pink too sweet and brown too quiet.',
     description:
       'Clay began as a demo experiment: a warm tone that would not fight with denim. The result sits between rose and rust, and works best when styled loose with a visible drape at the shoulder.',
@@ -192,7 +192,7 @@ export const products = [
     colour: 'Storm',
     price: 22,
     badge: null,
-    art: ['art/jersey-storm-1.svg', 'art/jersey-storm-2.svg', 'art/jersey-storm-3.svg'],
+    art: ['art/jersey-storm-1.jpg', 'art/jersey-storm-2.jpg', 'art/jersey-storm-3.jpg'],
     summary: 'A cool grey with a blue cast — the travel shade that hides a long day.',
     description:
       'Storm is the practical one. A cool grey reads neutral in almost any light, forgives creases on a long flight, and works as the third colour in a three-hijab capsule alongside Ink and Sandstone.',
@@ -215,7 +215,7 @@ export const products = [
     colour: 'Dune print',
     price: 26,
     badge: 'New',
-    art: ['art/print-dune-1.svg', 'art/print-dune-2.svg', 'art/print-dune-3.svg'],
+    art: ['art/print-dune-1.jpg', 'art/print-dune-2.jpg', 'art/print-dune-3.jpg'],
     summary: 'A tonal sand-on-sand repeat print, sheer enough to layer over a solid cap.',
     description:
       'Dune is the quietest of the three demo prints: a tonal repeat on a sand ground that only becomes visible up close. It is the print for people who say they do not wear prints.',
@@ -238,7 +238,7 @@ export const products = [
     colour: 'Terracotta leaf',
     price: 26,
     badge: null,
-    art: ['art/print-leaf-1.svg', 'art/print-leaf-2.svg', 'art/print-leaf-3.svg'],
+    art: ['art/print-leaf-1.jpg', 'art/print-leaf-2.jpg', 'art/print-leaf-3.jpg'],
     summary: 'Loose botanical marks in rust and cream — the wedding-guest option.',
     description:
       'A scattered leaf motif drawn in rust, cream and a little olive. In the demo line it is the print we would send to a summer wedding, worn over an olive cap with a plain abaya.',
@@ -261,7 +261,7 @@ export const products = [
     colour: 'Midnight bloom',
     price: 26,
     badge: 'Limited',
-    art: ['art/print-bloom-1.svg', 'art/print-bloom-2.svg', 'art/print-bloom-3.svg'],
+    art: ['art/print-bloom-1.jpg', 'art/print-bloom-2.jpg', 'art/print-bloom-3.jpg'],
     summary: 'Pale florals on a deep plum ground, for evenings that run long.',
     description:
       'The darkest print in the demo collection. A deep plum ground with pale floral marks that catch light as the chiffon moves — the one to wear when the invitation says evening.',
@@ -286,7 +286,7 @@ export const posts = [
     date: '2026-10-14',
     readingTime: '5 min read',
     category: 'Fabric notes',
-    art: 'art/journal-drape.svg',
+    art: 'art/journal-drape.jpg',
     excerpt:
       'Modal, jersey and chiffon behave completely differently on the head. A short demo guide to picking a base fabric before you pick a colour.',
     sections: [
@@ -333,7 +333,7 @@ export const posts = [
     date: '2026-11-02',
     readingTime: '4 min read',
     category: 'Wardrobe',
-    art: 'art/journal-capsule.svg',
+    art: 'art/journal-capsule.jpg',
     excerpt:
       'Three hijabs, nine combinations, no decision fatigue in the morning. A demo framework for a small, working colour set.',
     sections: [

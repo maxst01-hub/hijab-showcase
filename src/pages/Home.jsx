@@ -52,7 +52,7 @@ export default function Home() {
           </div>
 
           <div className="hero__media">
-            <img src="art/hero.svg" alt="Abstract generated textile artwork in warm sand tones" />
+            <img src="art/hero.jpg" alt="Abstract generated textile artwork in warm sand tones" />
             <div className="hero__tag">
               <p>Collection 01</p>
               <strong>Everyday Modal</strong>
@@ -108,7 +108,7 @@ export default function Home() {
       <section className="section section--tint">
         <div className="shell split">
           <div className="split__media">
-            <img src="art/cover-bamboo-jersey.svg" alt="Generated abstract artwork suggesting jersey folds" loading="lazy" />
+            <img src="art/cover-bamboo-jersey.jpg" alt="Generated abstract artwork suggesting jersey folds" loading="lazy" />
           </div>
           <div className="split__body">
             <p className="eyebrow">Fabric notes</p>
